@@ -1,0 +1,130 @@
+body {
+  font-family: sans-serif;
+  background-color: #f4f7f9;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 30px;
+}
+
+.avatar-section {
+  flex-basis: 30%;
+  display: flex;
+  justify-content: center;
+}
+
+.avatar-placeholder {
+  width: 150px;
+  height: 150px;
+  background-color: #e9ecef;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Ini adalah gaya placeholder ikon user */
+  position: relative;
+}
+
+.avatar-placeholder::before {
+  content: "\f007"; /* Kode font awesome untuk ikon user */
+  font-family: "Font Awesome 5 Free"; /* Perlu menyertakan library font awesome */
+  font-weight: 900;
+  font-size: 60px;
+  color: #adb5bd;
+}
+
+.form-section {
+  flex-basis: 70%;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+input,
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.file-upload-group {
+  margin-top: 25px;
+}
+
+.file-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-file {
+  display: none;
+}
+
+.file-label {
+  background-color: #e9ecef;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.file-name {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.btn-save {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  float: right;
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+  .profile-card {
+      flex-direction: column;
+  }
+  .avatar-section {
+      margin-bottom: 20px;
+  }
+}
